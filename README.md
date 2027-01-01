@@ -1,4 +1,4 @@
-# Daniyal Shah
+# Syed Daniyal Shah
 
 AI graduate from Rawalpindi, Pakistan. I like building things that actually run. A model is only half the job until someone can use it from their phone.
 
